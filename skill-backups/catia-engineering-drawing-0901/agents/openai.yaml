@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "CATIA Engineering Drawing 0901"
+  short_description: "Human-reviewed CATIA V5 drawing layout, dimensions, datums and GD&T workflow"
+  default_prompt: "Use the CATIA Engineering Drawing 0901 workflow to create or review a template-based CATIA V5 mechanical drawing."
+
+policy:
+  allow_implicit_invocation: true

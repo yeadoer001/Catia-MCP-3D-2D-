@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "CATIA Engineering Drawing"
+  short_description: "CATIA V5 MCP mechanical part modeling and template-based manufacturing drawing workflow"
+  default_prompt: "Use the CATIA engineering drawing workflow to complete or review this CATIA V5 MCP part-and-drawing task."
+
+policy:
+  allow_implicit_invocation: true
